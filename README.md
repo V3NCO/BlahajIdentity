@@ -1,5 +1,9 @@
 # Blahaj Identity
 
+> [!WARNING]
+> A rewrite of this is now in the works, this repo is a mess anyways, see
+> https://github.com/V3NCO/Hajentity !
+
 A simple website that will make a profile for your beloved haj!
 
 ## Setting up a dev environment
