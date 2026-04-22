@@ -2,7 +2,7 @@
 
 > [!WARNING]
 > A rewrite of this is now in the works, this repo is a mess anyways, see
-> https://github.com/V3NCO/Hajentity !
+> https://github.com/V3NCO/Hajdentity !
 
 A simple website that will make a profile for your beloved haj!
 
